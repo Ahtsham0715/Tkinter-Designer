@@ -6,7 +6,6 @@ __pycache__/
 .idea/vcs.xml
 .idea/misc.xml
 .idea/workspace.xml
-.vscode
 build/
 dist/
 env
@@ -19,3 +18,5 @@ icon.icns
 .idea/Tkinter-Designer.iml
 .idea/inspectionProfiles/Project_Default.xml
 .eggs/README.txt
+config.bat
+node_modules

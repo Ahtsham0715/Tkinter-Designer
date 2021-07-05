@@ -6,6 +6,11 @@ import webbrowser
 from tkinter import *
 from tkinter import filedialog, messagebox
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 path = getattr(sys, "_MEIPASS", os.getcwd())
 os.chdir(path)
 

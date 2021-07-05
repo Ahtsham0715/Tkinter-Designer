@@ -2,6 +2,11 @@ import requests
 import os
 from tkinter import messagebox
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def generate_code(token, link, output_path):
     def get_color(element):
