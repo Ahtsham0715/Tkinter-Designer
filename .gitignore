@@ -6,7 +6,6 @@ __pycache__/
 .idea/vcs.xml
 .idea/misc.xml
 .idea/workspace.xml
-.vscode
 build/
 dist/
 env
@@ -14,3 +13,5 @@ resources/
 venv/
 *.egg-info/
 *.spec
+config.bat
+node_modules
